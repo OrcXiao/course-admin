@@ -1,0 +1,8 @@
+@font-face {
+  /* 重命名字体名-常规未加粗 */
+  font-family: 'OPPOSansR';
+  /* 引入字体 */
+  src: url('./OPPOSans-R.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
